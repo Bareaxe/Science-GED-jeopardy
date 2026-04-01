@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GED Science Jeopardy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🔬 GED Science Jeopardy</h1>
+  <p>Study Science GED skills by playing Jeopardy-style review!</p>
+</header>
+
+<section class="controls">
+  <div class="scoreboard">
+    <h2>Score</h2>
+    <div class="score-row">
+      <button id="minusScore">-</button>
+      <span id="score">0</span>
+      <button id="plusScore">+</button>
+    </div>
+    <button id="resetScore" class="danger">Reset Score</button>
+  </div>
+
+  <div class="timer">
+    <h2>Timer</h2>
+    <div class="timer-display" id="timerDisplay">30</div>
+    <div class="timer-buttons">
+      <button id="startTimer">Start</button>
+      <button id="stopTimer">Stop</button>
+      <button id="resetTimer" class="danger">Reset</button>
+    </div>
+  </div>
+</section>
+
+<main>
+  <div id="board" class="board"></div>
+</main>
+
+<!-- Question Modal -->
+<div id="modal" class="modal hidden">
+  <div class="modal-content">
+    <h2 id="modalTitle"></h2>
+    <p id="modalQuestion"></p>
+
+    <div class="modal-buttons">
+      <button id="showAnswer">Show Answer</button>
+      <button id="closeModal" class="danger">Close</button>
+    </div>
+
+    <div id="modalAnswerBox" class="answer-box hidden">
+      <h3>✅ Answer:</h3>
+      <p id="modalAnswer"></p>
+    </div>
+
+    <div id="dailyDoubleBox" class="daily-double hidden">
+      🎯 DAILY DOUBLE!
+      <p>Choose your wager before answering.</p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>Made for GED Science Study | Focus: Data, Experiments, Life Science, Earth Science, Physical Science</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
